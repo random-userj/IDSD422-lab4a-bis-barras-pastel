@@ -8,36 +8,25 @@ Se comparó el desempeño comercial de RetailAndina S.A. durante 56 días evalua
 
 ## 1. Tablas de frecuencia
 
-### Por región
+| Región | Días (Abs.) | Proporción (Rel.) | Sucursal | Días (Abs.) | Proporción (Rel.) |
+|---|---:|---:|---|---:|---:|
+| **Sierra** | 168 | 0.60 | Quito Norte | 56 | 0.20 |
+| **Costa** | 112 | 0.40 | Quito Sur | 56 | 0.20 |
+| **Total** | **280** | **1.00** | Guayaquil Centro | 56 | 0.20 |
+| | | | Guayaquil Norte | 56 | 0.20 |
+| | | | Cuenca | 56 | 0.20 |
+| | | | **Total** | **280** | **1.00** |
 
-| Región | Frecuencia absoluta | Frecuencia relativa |
-|---|---:|---:|
-| Sierra | 168 | 0.60 |
-| Costa | 112 | 0.40 |
-| **Total** | **280** | **1.00** |
-
-### Por sucursal
-
-| Sucursal | Frecuencia absoluta | Frecuencia relativa |
-|---|---:|---:|
-| Quito Norte | 56 | 0.20 |
-| Quito Sur | 56 | 0.20 |
-| Guayaquil Centro | 56 | 0.20 |
-| Guayaquil Norte | 56 | 0.20 |
-| Cuenca | 56 | 0.20 |
-| **Total** | **280** | **1.00** |
-
-La frecuencia de días mide exclusivamente la cobertura operativa de registros en el periodo (cantidad de jornadas reportadas por punto de venta), pero **no mide** el monto económico facturado ni la productividad comercial de cada local.
+La frecuencia de días mide exclusivamente la cobertura operativa de registros en el periodo (jornadas reportadas por punto de venta), pero **no mide** el monto económico facturado ni la productividad comercial de cada local.
 
 ## 2. Barras de días
 
-![Barras de días por región](figuras/barras_dias_region.png)
+| Barras de días por región | Barras de días por sucursal |
+| :---: | :---: |
+| <img src="figuras/barras_dias_region.png" width="330"> | <img src="figuras/barras_dias_sucursal.png" width="350"> |
 
-* **Barras de días por región (Base: Días):** De un vistazo se observa que la Sierra concentra 168 días registrados frente a 112 de la Costa, reflejando la presencia de tres locales serranos contra dos costeños. Se aplicó título descriptivo, eje Y con unidad («Días registrados») y escala iniciada en cero para conservar la proporción visual.
-
-![Barras de días por sucursal](figuras/barras_dias_sucursal.png)
-
-* **Barras de días por sucursal (Base: Días):** Las cinco sucursales operaron exactamente 56 días cada una, demostrando un panel balanceado sin días faltantes. Se usaron barras horizontales con eje X desde cero y unidad explícita para leer cómodamente los nombres largos de las sedes.
+* **Barras de días por región (Base: Días):** La Sierra concentra 168 días registrados frente a 112 de la Costa, reflejando tres locales serranos contra dos costeños. Se aplicó título descriptivo, eje Y con unidad («Días registrados») y escala desde cero.
+* **Barras de días por sucursal (Base: Días):** Las cinco sucursales operaron exactamente 56 días cada una, demostrando un panel balanceado. Se usaron barras horizontales con eje X desde cero para leer cómodamente los nombres de cada sede.
 
 ## 3. Días vs. volumen
 
@@ -51,23 +40,21 @@ En **base días**, la región **Sierra** tiene más registros (168 días, 60.0%)
 
 ## 4. Barras de volumen
 
-![Barras de volumen por región](figuras/barras_volumen_region.png)
+| Barras de volumen por región | Barras de volumen por sucursal |
+| :---: | :---: |
+| <img src="figuras/barras_volumen_region.png" width="330"> | <img src="figuras/barras_volumen_sucursal.png" width="365"> |
 
-* **Barras de volumen por región (Base: Dólares USD):** La Sierra alcanza USD 266,792 (51.85%) y la Costa USD 247,784 (48.15%), reduciendo drásticamente la brecha observada en días. El gráfico arranca en cero, ordena de mayor a menor e incluye separador de miles en el eje «Ventas (USD)».
-
-![Barras de volumen por sucursal](figuras/barras_volumen_sucursal.png)
-
-* **Barras de volumen por sucursal (Base: Dólares USD):** Guayaquil Centro (USD 130,917) y Guayaquil Norte (USD 116,867) lideran la facturación, seguidas por Quito Norte (USD 108,537), Quito Sur (USD 85,784) y Cuenca (USD 72,471). Las barras son horizontales para evitar etiquetas inclinadas y están ordenadas por magnitud para identificar el ranking inmediato.
+* **Barras de volumen por región (Base: Dólares USD):** La Sierra alcanza USD 266,792 (51.85%) y la Costa USD 247,784 (48.15%), reduciendo la brecha vista en días. Arranca en cero, ordena de mayor a menor e incluye separador de miles en el eje «Ventas (USD)».
+* **Barras de volumen por sucursal (Base: Dólares USD):** Guayaquil Centro (USD 130,917) y Guayaquil Norte (USD 116,867) lideran la facturación, seguidas por Quito Norte (USD 108,537), Quito Sur (USD 85,784) y Cuenca (USD 72,471). Son horizontales y ordenadas por magnitud para facilitar el ranking.
 
 ## 5. Pasteles
 
-![Pastel por región](figuras/pastel_dias_region.png)
+| Pastel por región (Base: Días) | Pastel por sucursal (Base: Dólares USD) |
+| :---: | :---: |
+| <img src="figuras/pastel_dias_region.png" width="310"> | <img src="figuras/pastel_volumen_sucursal.png" width="330"> |
 
 * **Pastel por región (Base: Días):** Muestra la partición 60.0% Sierra y 40.0% Costa. **Evaluación:** Aunque es válido por tener solo dos categorías que suman 100%, no aporta información adicional frente a las barras de la sección 2 y obliga a leer etiquetas para precisar la diferencia.
-
-![Pastel por sucursal](figuras/pastel_volumen_sucursal.png)
-
-* **Pastel por sucursal (Base: Dólares USD):** Reparte el total de USD 514,576 entre las cinco sedes (desde 25.4% en Guayaquil Centro hasta 14.1% en Cuenca). **Diagnóstico:** Con cinco categorías de proporciones cercanas (25.4%, 22.7% y 21.1%), la percepción de ángulos dificulta comparar cuál es mayor; en su lugar debe usarse un **gráfico de barras horizontales ordenadas** (como en la sección 4).
+* **Pastel por sucursal (Base: Dólares USD):** Reparte USD 514,576 entre las cinco sedes (desde 25.4% en Guayaquil Centro hasta 14.1% en Cuenca). **Diagnóstico:** Con cinco categorías de proporciones cercanas (25.4%, 22.7% y 21.1%), la percepción de ángulos dificulta comparar cuál es mayor; debe usarse un **gráfico de barras horizontales ordenadas** (sección 4).
 
 ## 6. Interpretación para gerencia
 
