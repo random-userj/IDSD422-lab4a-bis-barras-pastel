@@ -4,7 +4,7 @@
 
 ## Resumen ejecutivo
 
-Se comparó el desempeño comercial de RetailAndina S.A. durante 56 días evaluando dos bases distintas: la frecuencia de registros (**días**) y el volumen monetario (**dólares USD**). Aunque la región Sierra lidera en días registrados (60.0%), la Costa alcanza una venta media diaria superior ($2,212.36 frente a $1,588.05 en Sierra). Este contraste permite a gerencia separar el efecto de cobertura por número de locales frente al rendimiento real por punto de venta.
+Se comparó el desempeño comercial de RetailAndina S.A. durante 56 días evaluando dos bases distintas: la frecuencia de registros (**días**) y el volumen monetario (**dólares USD**). Aunque la región Sierra lidera en días registrados (60.0%), la Costa alcanza una venta media diaria superior (USD 2,212.36 frente a USD 1,588.05 en Sierra). Este contraste permite a gerencia separar el efecto de cobertura por número de locales frente al rendimiento real por punto de venta.
 
 ## 1. Tablas de frecuencia
 
@@ -43,21 +43,21 @@ La frecuencia de días mide exclusivamente la cobertura operativa de registros e
 
 | Región | Días | % días | Ventas (USD) | % volumen | Venta media por día |
 |---|---:|---:|---:|---:|---:|
-| Sierra | 168 | 60.0% | $266,792 | 51.85% | $1,588.05 |
-| Costa | 112 | 40.0% | $247,784 | 48.15% | $2,212.36 |
-| **Total** | **280** | **100.0%** | **$514,576** | **100.0%** | **$1,837.77** |
+| Sierra | 168 | 60.0% | USD 266,792 | 51.85% | USD 1,588.05 |
+| Costa | 112 | 40.0% | USD 247,784 | 48.15% | USD 2,212.36 |
+| **Total** | **280** | **100.0%** | **USD 514,576** | **100.0%** | **USD 1,837.77** |
 
-En **base días**, la región **Sierra** tiene más registros (168 días, 60.0%), mientras que en **base dólares**, la región **Costa** vende más por día con un promedio de **$2,212.36/día** frente a **$1,588.05/día** de la Sierra. No coinciden porque el total de días depende del número de sucursales (3 en Sierra vs. 2 en Costa), mientras que el ingreso diario responde al mayor volumen facturado por los locales de Guayaquil.
+En **base días**, la región **Sierra** tiene más registros (168 días, 60.0%), mientras que en **base dólares**, la región **Costa** vende más por día con un promedio de **USD 2,212.36/día** frente a **USD 1,588.05/día** de la Sierra. No coinciden porque el total de días depende del número de sucursales (3 en Sierra vs. 2 en Costa), mientras que el ingreso diario responde al mayor volumen facturado por los locales de Guayaquil.
 
 ## 4. Barras de volumen
 
 ![Barras de volumen por región](figuras/barras_volumen_region.png)
 
-* **Barras de volumen por región (Base: Dólares USD):** La Sierra alcanza $266,792 (51.85%) y la Costa $247,784 (48.15%), reduciendo drásticamente la brecha observada en días. El gráfico arranca en cero, ordena de mayor a menor e incluye separador de miles en el eje «Ventas (USD)».
+* **Barras de volumen por región (Base: Dólares USD):** La Sierra alcanza USD 266,792 (51.85%) y la Costa USD 247,784 (48.15%), reduciendo drásticamente la brecha observada en días. El gráfico arranca en cero, ordena de mayor a menor e incluye separador de miles en el eje «Ventas (USD)».
 
 ![Barras de volumen por sucursal](figuras/barras_volumen_sucursal.png)
 
-* **Barras de volumen por sucursal (Base: Dólares USD):** Guayaquil Centro ($130,917) y Guayaquil Norte ($116,867) lideran la facturación, seguidas por Quito Norte ($108,537), Quito Sur ($85,784) y Cuenca ($72,471). Las barras son horizontales para evitar etiquetas inclinadas y están ordenadas por magnitud para identificar el ranking inmediato.
+* **Barras de volumen por sucursal (Base: Dólares USD):** Guayaquil Centro (USD 130,917) y Guayaquil Norte (USD 116,867) lideran la facturación, seguidas por Quito Norte (USD 108,537), Quito Sur (USD 85,784) y Cuenca (USD 72,471). Las barras son horizontales para evitar etiquetas inclinadas y están ordenadas por magnitud para identificar el ranking inmediato.
 
 ## 5. Pasteles
 
@@ -67,21 +67,8 @@ En **base días**, la región **Sierra** tiene más registros (168 días, 60.0%)
 
 ![Pastel por sucursal](figuras/pastel_volumen_sucursal.png)
 
-* **Pastel por sucursal (Base: Dólares USD):** Reparte el total de $514,576 entre las cinco sedes (desde 25.4% en Guayaquil Centro hasta 14.1% en Cuenca). **Diagnóstico:** Con cinco categorías de proporciones cercanas (25.4%, 22.7% y 21.1%), la percepción de ángulos dificulta comparar cuál es mayor; en su lugar debe usarse un **gráfico de barras horizontales ordenadas** (como en la sección 4).
+* **Pastel por sucursal (Base: Dólares USD):** Reparte el total de USD 514,576 entre las cinco sedes (desde 25.4% en Guayaquil Centro hasta 14.1% en Cuenca). **Diagnóstico:** Con cinco categorías de proporciones cercanas (25.4%, 22.7% y 21.1%), la percepción de ángulos dificulta comparar cuál es mayor; en su lugar debe usarse un **gráfico de barras horizontales ordenadas** (como en la sección 4).
 
 ## 6. Interpretación para gerencia
 
-En **base dólares**, la región **Costa** genera la mayor venta media diaria ($2,212.36/día vs. $1,588.05/día en Sierra), pero no lidera en **base días** (112 días vs. 168) porque solo opera dos sucursales frente a tres de la Sierra[cite: 1]. Con esta evidencia, gerencia puede tomar decisiones de expansión o asignación de inventario en Guayaquil basándose en su alta rotación diaria, evitando sesgos por el conteo simple de locales.
-
-## Checklist antes de entregar
-
-- [x] Las tablas cierran en 280 y 1.0.
-- [x] Los títulos dicen qué se muestra.
-- [x] Los ejes tienen unidades.
-- [x] Las barras arrancan en cero.
-- [x] Las barras de sucursal están ordenadas y son horizontales.
-- [x] El pastel de región tiene una frase de evaluación.
-- [x] El pastel de sucursal tiene un diagnóstico.
-- [x] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
-- [x] El código corre desde la raíz del repositorio.
-- [x] Los gráficos están guardados en `figuras/`.
+En **base dólares**, la región **Costa** genera la mayor venta media diaria (USD 2,212.36/día vs. USD 1,588.05/día en Sierra), pero no lidera en **base días** (112 días vs. 168) porque solo opera dos sucursales frente a tres de la Sierra. Con esta evidencia, gerencia puede tomar decisiones de expansión o asignación de inventario en Guayaquil basándose en su alta rotación diaria, evitando sesgos por el conteo simple de locales.
